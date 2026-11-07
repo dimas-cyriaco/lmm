@@ -1,4 +1,9 @@
 /prior-art
-/.agents/skills
-/.scratch/linux-cli-mod-manager
+/.agents
+/.scratch
 /skills-lock.json
+
+# Zig build artifacts
+/.zig-cache/
+/zig-out/
+/zig-pkg/
