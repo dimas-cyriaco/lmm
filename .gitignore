@@ -3,7 +3,5 @@
 /.scratch
 /skills-lock.json
 
-# Zig build artifacts
-/.zig-cache/
-/zig-out/
-/zig-pkg/
+# Rust build artifacts
+/target/
